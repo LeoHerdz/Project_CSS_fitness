@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+      }
+      body{
+        background-color: rgb(78, 83, 98);
+
+      }
+      .container {
+        display: flex;
+        text-align: center;
+        font-size: 24px;
+       
+        padding: 20px;
+        justify-content: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+      .items {
+        width: 400px;
+        height: 200px;
+        padding: 20px;
+        background-color: rgb(214, 35, 11);
+        color: #ffffff;
+        border-top-left-radius: 15px;
+        border-top-right-radius: 15px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        box-shadow: 5px 5px 10px black;
+      }
+      .readbox {
+      padding: 10px;
+      border: 1px solid #d4d4d4;
+      margin: 15px 0;
+      background: linear-gradient(to right, rgb(85, 168, 85), #1e751e);
+      border-radius: 8px;
+      color: #ffffff;
+      
+      }
+       #middle {
+      
+      width: 400px;
+      height: 500px;
+      padding: 20px;
+      background: #fff;
+      box-shadow: 5px 5px 10px black;
+       }
+       #emoji {
+      width: 40px;
+      height: 40px;
+      background-color: #fba063;
+      text-align: center;
+      border-radius: 100px;
+       }
+       .desc{
+        font-size: 15px;
+       }
+       .read {
+      padding: 20px;
+      border: 1px solid #d4d4d4;
+      margin: 15px 0;
+      background: #0d34a7;
+      border-radius: 8px;
+      color: #ffffff;
+      text-align: center;
+      background: linear-gradient(to right, rgb(67, 88, 162), #0d34a7);
+       }
+       .bottom {
+        width: 400px;
+        height: 100px;
+        background-color: rgb(146, 11, 214);
+        color: #ffffff;
+        border-bottom-left-radius: 15px;
+        border-bottom-right-radius: 15px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        box-shadow: 5px 5px 10px black;
+       }
+       #adress{
+        font-size: 18px;
+       }
+       #price{
+        font-size: 30px;
+        color: #f7caad;
+        text-align: center;
+        text-shadow: 1px 1px 2px rgb(40, 39, 39);
+       }
+    </style>
+  </head>
+  <body>
+    <!--"container holds evrything"-->
+    <section class="container">
+        <div class="items">
+        <h2>FitZone</h2>
+        <p>Transform Your Body</p>
+        <p id="emoji">💪</p>
+        </div>
+        <!--middle-->
+        <section id="middle">
+        <h3>Training Programs</h3>
+        <!--Readbox = Green boxes-->
+        <div class="readbox">
+          <h6>Weight Training</h6>
+          <p class="desc">Build Strength with our Equipment</p>
+        </div>
+        <div class="readbox">
+          <h6>Cardio Classes</h6>
+          <p class="desc">High Energy Group Workouts</p>
+        </div>
+        <div class="readbox">
+          <h6>Personal Training</h>
+          <p class="desc">One-on-One Coaching Sessions</p>
+        </div>
+        <div class="readbox">
+          <h6>Yoga & Pilates</h6>
+          <p class="desc">Flexibility & Mindfulness</p>
+        </div>
+        <!--Read = purple box-->
+        <div class="read">
+          <h6 id="Visit"><strong>Monthly Membership</strong></h6>
+          <p id="price"><strong>$39</strong></p>
+          <p class="desc">Unlimted Access</p>
+        </div>
+        <!--Bottom piece-->
+        </section>
+            <div class="bottom">
+        <h6><strong>Visit Our Gym</strong></h6>
+        <p id="adress">789 Fitness Street</p>
+        <p class="desc">Open 24/7</p>
+        </div>
+  </body>
+</html>
